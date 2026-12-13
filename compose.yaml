@@ -1,0 +1,12 @@
+services:
+  studentapi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: studentapi:latest
+    container_name: studentapi
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+    restart: unless-stopped

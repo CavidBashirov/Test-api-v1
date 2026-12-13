@@ -1,0 +1,39 @@
+@StudentApi_HostAddress = http://localhost:5185
+
+GET {{StudentApi_HostAddress}}/api/students
+Accept: application/json
+
+###
+
+GET {{StudentApi_HostAddress}}/api/students/1
+Accept: application/json
+
+###
+
+POST {{StudentApi_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "firstName": "Murad",
+  "lastName": "Hasanov",
+  "email": "murad@example.com",
+  "age": 21
+}
+
+###
+
+PUT {{StudentApi_HostAddress}}/api/students/1
+Content-Type: application/json
+
+{
+  "firstName": "Ali",
+  "lastName": "Aliyev",
+  "email": "ali.new@example.com",
+  "age": 21
+}
+
+###
+
+DELETE {{StudentApi_HostAddress}}/api/students/2
+
+###
