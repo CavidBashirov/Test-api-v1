@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wWsLD7H/dFM=",
+  "dgSpecHash": "QZE2AscSELQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\studentapi\\StudentApi.csproj",
+  "projectFilePath": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\StudentApi\\StudentApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Cavid\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
     "C:\\Users\\Cavid\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",

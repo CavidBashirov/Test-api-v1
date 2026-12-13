@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\studentapi\\StudentApi.csproj": {}
+    "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\StudentApi\\StudentApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\studentapi\\StudentApi.csproj": {
+    "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\StudentApi\\StudentApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\studentapi\\StudentApi.csproj",
+        "projectUniqueName": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\StudentApi\\StudentApi.csproj",
         "projectName": "StudentApi",
-        "projectPath": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\studentapi\\StudentApi.csproj",
+        "projectPath": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\StudentApi\\StudentApi.csproj",
         "packagesPath": "C:\\Users\\Cavid\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\studentapi\\obj\\",
+        "outputPath": "C:\\Users\\Cavid\\OneDrive\\Desktop\\Pa502Docker\\StudentApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

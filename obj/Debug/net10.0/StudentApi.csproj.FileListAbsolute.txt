@@ -32,3 +32,4 @@ C:\Users\Cavid\OneDrive\Desktop\Pa502Docker\StudentApi\obj\Debug\net10.0\Student
 C:\Users\Cavid\OneDrive\Desktop\Pa502Docker\StudentApi\obj\Debug\net10.0\StudentApi.genruntimeconfig.cache
 C:\Users\Cavid\OneDrive\Desktop\Pa502Docker\StudentApi\obj\Debug\net10.0\ref\StudentApi.dll
 C:\Users\Cavid\OneDrive\Desktop\Pa502Docker\StudentApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Cavid\OneDrive\Desktop\Pa502Docker\StudentApi\obj\Debug\net10.0\StudentApi.sourcelink.json
