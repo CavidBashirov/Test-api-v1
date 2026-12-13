@@ -31,6 +31,35 @@ public class StudentsController : ControllerBase
         return student is null ? NotFound() : Ok(student);
     }
 
+    // GET: api/students/search?name=ali&minAge=18&maxAge=25
+    // All parameters are optional and combined with AND.
+    // "name" matches first name, last name or email (case-insensitive, partial match).
+    [HttpGet("search")]
+    public ActionResult<IEnumerable<Student>> Search(
+        [FromQuery] string? name,
+        [FromQuery] int? minAge,
+        [FromQuery] int? maxAge)
+    {
+        IEnumerable<Student> result = Students;
+
+        if (!string.IsNullOrWhiteSpace(name))
+        {
+            var term = name.Trim();
+            result = result.Where(s =>
+                s.FirstName.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+                s.LastName.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+                s.Email.Contains(term, StringComparison.OrdinalIgnoreCase));
+        }
+
+        if (minAge.HasValue)
+            result = result.Where(s => s.Age >= minAge.Value);
+
+        if (maxAge.HasValue)
+            result = result.Where(s => s.Age <= maxAge.Value);
+
+        return Ok(result.ToList());
+    }
+
     // POST: api/students
     [HttpPost]
     public ActionResult<Student> Create(Student student)
